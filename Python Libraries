@@ -1,2 +1,5 @@
-NumPy, Pandas, SciPy
-import numpy;
+import numpy as np;
+arr = np.array([10, 20, 30, 40]);
+print(np.mean(arr)) 
+# Output: 25.0
+
