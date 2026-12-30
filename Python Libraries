@@ -2,6 +2,10 @@ import numpy as np;
 arr = np.array([10, 20, 30, 40]);
 print(np.mean(arr)) 
 # Output: 25.0
+
+
+
+
 import pandas as pd
 df = pd.DataFrame({"Item": ["A", "B"], "Price": [100, 200]})
 print(df[df["Price"] > 150])
