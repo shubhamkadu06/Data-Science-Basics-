@@ -1,3 +1,4 @@
+NumPy: The foundation for numerical computing, providing fast multi-dimensional arrays and matrix operations.
 import numpy as np;
 arr = np.array([10, 20, 30, 40]);
 print(np.mean(arr)) 
